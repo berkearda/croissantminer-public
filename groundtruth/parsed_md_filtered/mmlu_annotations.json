@@ -1,0 +1,87 @@
+[
+  {
+    "sc:description": "This is a massive multitask test consisting of multiple-choice questions from various branches of knowledge. The test spans subjects in the humanities, social sciences, hard sciences, and other areas that are important for some people to learn. This covers 57 tasks including elementary mathematics, US history, computer science, law, and more. To attain high accuracy on this test, models must possess extensive world knowledge and problem solving ability.",
+    "sc:license": "MIT License",
+    "sc:name": "mmlu",
+    "sc:url": "https://github.com/hendrycks/test",
+    "sc:creator": [
+      {
+        "@type": "Person",
+        "email": "mailto:dan@safe.ai",
+        "name": "Dan Hendrycks"
+      },
+      {
+        "@type": "Person",
+        "name": "Collin Burns"
+      },
+      {
+        "@type": "Person",
+        "name": "Steven Basart"
+      },
+      {
+        "@type": "Person",
+        "email": "mailto:andyzou@cmu.edu",
+        "name": "Andy Zou"
+      }
+    ],
+    "sc:publisher": "ICLR 2021",
+    "sc:datePublished": "12/01/2021",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{hendryckstest2021, title={Measuring Massive Multitask Language Understanding}, author={Dan Hendrycks and Collin Burns and Steven Basart and Andy Zou and Mantas Mazeika and Dawn Song and Jacob Steinhardt}, journal={Proceedings of the International Conference on Learning Representations (ICLR)}, year={2021}} @article{hendrycks2021ethics, title={Aligning AI With Shared Human Values}, author={Dan Hendrycks and Collin Burns and Steven Basart and Andrew Critch and Jerry Li and Dawn Song and Jacob Steinhardt}, journal={Proceedings of the International Conference on Learning Representations (ICLR)}, year={2021}}",
+    "cr:isLiveDataset": "1",
+    "rai:dataCollection": "The test includes 57 tasks, mirroring the number of Atari games, covering humanities, social sciences, hard sciences, and more. Questions were manually gathered by students from online resources, including practice exams for GRE, USMLE, and undergraduate courses. Tasks are categorized by difficulty levels such as Elementary, High School, College, and Professional. 15,908 questions were collected and divided into a few-shot development set (5 questions per subject), a validation set (1,540 questions), and a test set (14,079 questions)",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Manually",
+    "rai:annotatorDemographics": "Graduate and undergraduate students",
+    "rai:dataUseCases": "A benchmark for assessing language models across a diverse set of subjects that humans learn.",
+    "rai:personalSensitiveInformation": "Not disclosed",
+    "dataset_name": "MMLU",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/cais/mmlu"
+  },
+  {
+    "sc:description": "high accuracy on this test, models must possess extensive world knowledge and problem solving ability.",
+    "sc:license": "MIT",
+    "sc:name": "mmlu",
+    "sc:url": "https://huggingface.co/datasets/cais/mmlu",
+    "sc:creator": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt",
+    "sc:publisher": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt",
+    "sc:datePublished": "Jan 2021",
+    "sc:inLanguage": "English",
+    "cr:citeAs": [
+      "@article{hendryckstest2021, title={Measuring Massive Multitask Language Understanding}, author={Dan Hendrycks and Collin Burns and Steven Basart and Andy Zou and Mantas Mazeika and Dawn Song and Jacob Steinhardt}, journal={Proceedings of the International Conference on Learning Representations (ICLR)}, year={2021}}",
+      "@article{hendrycks2021ethics, title={Aligning AI With Shared Human Values}, author={Dan Hendrycks and Collin Burns and Steven Basart and Andrew Critch and Jerry Li and Dawn Song and Jacob Steinhardt}, journal={Proceedings of the International Conference on Learning Representations (ICLR)}, year={2021}}"
+    ],
+    "cr:isLiveDataset": "false",
+    "rai:dataCollection": "The dataset collects 15908 questions which were manually collected by graduate and undergraduate students from freely available sources online. These include practice questions for tests such as the Graduate Record Examination and the United States Medical Licensing Examination. It also includes questions designed for undergraduate courses and questions designed for readers of Oxford University Press books.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "None. The questions were already annotated.",
+    "rai:annotatorDemographics": "None. The questions were already annotated. Correct answers for the questions were already provided.",
+    "rai:dataUseCases": "Multitask Natural Language Understanding",
+    "rai:personalSensitiveInformation": "NA",
+    "dataset_name": "MMLU",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/cais/mmlu"
+  },
+  {
+    "sc:description": "that are important for some people to learn. This covers 57 tasks including elementary mathematics, US history, computer science, law, and more. To attain high accuracy on this test, models must possess extensive world knowledge and problem solving ability. A complete list of tasks: ['abstract_algebra', 'anatomy', 'astronomy', 'business_ethics', 'clinical_knowledge', 'college_biology', 'college_chemistry', 'college_computer_science', 'college_mathematics', 'college_medicine', 'college_physics', 'computer_security', 'conceptual_physics', 'econometrics', 'electrical_engineering', 'elementary_mathematics', 'formal_logic', 'global_facts', 'high_school_biology', 'high_school_chemistry', 'high_school_computer_science', 'high_school_european_history', 'high_school_geography', 'high_school_government_and_politics', 'high_school_macroeconomics', 'high_school_mathematics', 'high_school_microeconomics', 'high_school_physics', 'high_school_psychology', 'high_school_statistics', 'high_school_us_history', 'high_school_world_history', 'human_aging', 'human_sexuality', 'international_law', 'jurisprudence', 'logical_fallacies', 'machine_learning', 'management', 'marketing', 'medical_genetics', 'miscellaneous', 'moral_disputes', 'moral_scenarios', 'nutrition', 'philosophy', 'prehistory', 'professional_accounting', 'professional_law', 'professional_medicine', 'professional_psychology', 'public_relations', 'security_studies', 'sociology', 'us_foreign_policy', 'virology', 'world_religions']",
+    "sc:license": "https://github.com/hendrycks/test/blob/master/LICENSE",
+    "sc:name": "mmlu",
+    "sc:url": "https://github.com/hendrycks/test/blob/master/README.md",
+    "sc:creator": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, Jacob Steinhardt",
+    "sc:publisher": "Dan Hendrycks",
+    "sc:datePublished": "7 Sep 2020",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{hendryckstest2021, title={Measuring Massive Multitask Language Understanding}, author={Dan Hendrycks and Collin Burns and Steven Basart and Andy Zou and Mantas Mazeika and Dawn Song and Jacob Steinhardt}, journal={Proceedings of the International Conference on Learning Representations (ICLR)}, year={2021}}",
+    "cr:isLiveDataset": "false",
+    "rai:dataCollection": "We create a massive multitask test consisting of multiple-choice questions from various branches of knowledge. The test spans subjects in the humanities, social sciences, hard sciences, and other areas that are important for some people to learn. There are 57 tasks in total, which is also the number of Atari games (Bellemare et al., 2013), all of which are listed in Appendix B. The questions in the dataset were manually collected by graduate and undergraduate students from freely available sources online. These include practice questions for tests such as the Graduate Record Examination and the United States Medical Licensing Examination. It also includes questions designed for undergraduate courses and questions designed for readers of Oxford University Press books. Some tasks cover a subject, like psychology, but at a specific level of difficulty, such as 'Elementary,' 'High School,' 'College,' or 'Professional.' For example, the 'Professional Psychology' task draws on questions from freely available practice questions for the Examination for Professional Practice in Psychology, while the 'High School Psychology' task has questions like those from Advanced Placement Psychology examinations. We collected 15908 questions in total, which we split into a few-shot development set, a validation set, and a test set. The few-shot development set has 5 questions per subject, the validation set may be used for selecting hyperparameters and is made of 1540 questions, and the test set has 14079 questions. Each subject contains 100 test examples at the minimum, which is longer than most exams designed to assess people. Human-level accuracy on this test varies. Unspecialized humans from Amazon Mechanical Turk obtain 34.5% accuracy on this test. Meanwhile, expert-level performance can be far higher. For example, real-world test-taker human accuracy at the 95th percentile is around 87% for US Medical Licensing Examinations, and these questions make up our 'Professional Medicine' task. If we take the 95th percentile human test-taker accuracy for exams that build up our test, and if we make an educated guess when such information is unavailable, we then estimate that expert-level accuracy is approximately 89.8%. Since our test aggregates different subjects and several levels of difficulty, we measure more than straightforward commonsense or narrow linguistic understanding. Instead, we measure arbitrary real-world text understanding. Since models are pretrained on the Internet, this enables us to test how well they can extract useful knowledge from massive corpora. Future models that use this test could be single models or a mixture of experts model. To succeed at our test, future models should be well-rounded, possess extensive world knowledge, and develop expert-level problem solving ability. These properties make the test likely to be an enduring and informative goalpost.",
+    "rai:dataCollectionTimeframe": "NA",
+    "rai:dataAnnotationPlatform": "manually collected from freely available sources online",
+    "rai:annotatorDemographics": "graduate and undergraduate students",
+    "rai:dataUseCases": "Testing Multimodal Understanding",
+    "rai:personalSensitiveInformation": "NA",
+    "dataset_name": "MMLU",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/cais/mmlu"
+  }
+]

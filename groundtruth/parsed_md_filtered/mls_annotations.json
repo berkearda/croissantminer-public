@@ -1,0 +1,54 @@
+[
+  {
+    "sc:description": "MLS dataset is a large multilingual corpus suitable for speech research. The dataset is derived from read audiobooks from LibriVox and consists of 8 languages - English, German, Dutch, Spanish, French, Italian, Portuguese, Polish. It includes about 44.5K hours of English and a total of about 6K hours for other languages.",
+    "sc:license": "Creative Commons 4.0",
+    "sc:name": "mls_eng_10k",
+    "sc:url": "https://huggingface.co/datasets/parler-tts/mls_eng_10k",
+    "sc:creator": "Pratap et al",
+    "sc:publisher": "ISCA - International Speech Communication Association",
+    "sc:datePublished": "December 7, 2020",
+    "sc:inLanguage": "English, German, Dutch, Spanish, French, Italian, Portuguese, Polish",
+    "cr:citeAs": "@article{Pratap2020MLSAL, title={MLS: A Large-Scale Multilingual Dataset for Speech Research}, author={Vineel Pratap and Qiantong Xu and Anuroop Sriram and Gabriel Synnaeve and Ronan Collobert}, journal={ArXiv}, year={2020}, volume={abs/2012.03411}}",
+    "dataset_name": "MLS",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/parler-tts/mls_eng_10k"
+  },
+  {
+    "@type": "sc:Date",
+    "@value": "2024-03-11",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{Pratap2020MLSAL, title={MLS: A Large-Scale Multilingual Dataset for Speech Research}, author={Vineel Pratap and Qiantong Xu and Anuroop Sriram and Gabriel Synnaeve and Ronan Collobert}, journal={ArXiv}, year={2020}, volume={abs/2012.03411}}",
+    "cr:isLiveDataset": {
+      "@type": "sc:Boolean",
+      "@value": "False"
+    },
+    "rai:dataCollection": "The dataset is derived from read audiobooks from LibriVox and consists of 8 languages - English, German, Dutch, Spanish, French, Italian, Portuguese, Polish.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "None, a semi-supervised learning approach is followed with pseudo-label generation",
+    "rai:annotatorDemographics": "N/A",
+    "rai:dataUseCases": "The dataset can be used for training, validation, testing, and fine-tuning.",
+    "rai:personalSensitiveInformation": "The data has been completely de-identified",
+    "dataset_name": "MLS",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/parler-tts/mls_eng_10k"
+  },
+  {
+    "sc:name": "parler-tts/mls_eng_10k",
+    "sc:url": "https://huggingface.co/datasets/parler-tts/mls_eng_10k",
+    "sc:creator": "Vineel Pratap",
+    "sc:publisher": "ISCA",
+    "sc:datePublished": "7 Dec 2020",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{Pratap2020MLSAL, title={MLS: A Large-Scale Multilingual Dataset for Speech Research}, author={Vineel Pratap and Qiantong Xu and Anuroop Sriram and Gabriel Synnaeve and Ronan Collobert}, journal={ArXiv}, year={2020}, volume={abs/2012.03411}}",
+    "cr:isLiveDataset": "No",
+    "rai:dataCollection": "The transcript retrieval process involved finding the true target label for the audio segments from the source text of audio. To address challenges with numbers and punctuation in dataset preparation, text matching with pseudo labels is used to replace numbers, while heuristics are applied for hyphens and apostrophes; for dataset splits, books are filtered and speakers are labeled by gender, then split into training, development, and test sets ensuring speaker balance and duration; additional exclusivity measures are applied for English datasets; limited supervision datasets are also provided for each language, comprising various hour-based and minute-based subsets sampled from available speakers.",
+    "rai:dataCollectionTimeframe": "",
+    "rai:dataAnnotationPlatform": "LibriVox APIs",
+    "rai:annotatorDemographics": "Automated Tool; Researchers led the development of automation tools and software to guide the data development and processing",
+    "rai:dataUseCases": "ASR and Text-To-Speech (TTS) research",
+    "rai:personalSensitiveInformation": "Paper authors/researchers who conducted the automated data collection",
+    "dataset_name": "MLS",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/parler-tts/mls_eng_10k"
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "sc:description": "Evaluation datasets for low-resource machine translation: Nepali-English and Sinhala-English.",
+    "sc:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sc:name": "flores",
+    "sc:url": "https://github.com/facebookresearch/flores/tree/main/previous_releases/floresv1",
+    "sc:creator": "Guzmán, Francisco and Chen, Peng-Jen and Ott, Myle and Pino, Juan and Lample, Guillaume and Koehn, Philipp and Chaudhary, Vishrav and Ranzato, Marc'Aurelio",
+    "sc:publisher": "Guzmán, Francisco and Chen, Peng-Jen and Ott, Myle and Pino, Juan and Lample, Guillaume and Koehn, Philipp and Chaudhary, Vishrav and Ranzato, Marc'Aurelio",
+    "sc:datePublished": "February 4, 2019",
+    "sc:inLanguage": "Nepali–English and Sinhala–English",
+    "cr:citeAs": "@inproceedings{, title={Two New Evaluation Datasets for Low-Resource Machine Translation: Nepali-English and Sinhala-English}, author={Guzmán, Francisco and Chen, Peng-Jen and Ott, Myle and Pino, Juan and Lample, Guillaume and Koehn, Philipp and Chaudhary, Vishrav and Ranzato, Marc'Aurelio}, journal={arXiv preprint arXiv:1902.01382}, year={2019}}",
+    "cr:isLiveDataset": "true",
+    "rai:dataCollection": "Sentences were randomly extracted from Wikipedia pages in each language and translated by professional translators. Wikipedia pages in English, Nepali and Sinhala ({en,ne,si}.wikipedia.org) were collected from a Wikipedia crawl of early May 2018. To select sentences for translation, Wikipedia documents were filtered to only retain the top 25 documents that contain the largest number of candidate sentences in each source language. Candidate sentences were sentences that matched the intended language according to a language model and had 50 to 150 words. Afterwards, a manual filter was applied. Sentences in English must have started with an uppercase letter and ended in a period. Sentences in Nepali and Sinhala were filtered with a regular expression to avoid symbols such as bullet points, repeated dashes or periods and avoid ASCII characters. From the filtered documents, 2,500 random sentences were sampled for each language. English was translated to Nepali and Sinhala, while Nepali and Sinhala were only translated to English. Each string was translated twice by different translators. Both automatic and manual methods were used to detect high and low quality translations. Automatic checks were used to find low quality translations which were sent for rework. The original and reworked passing results were then sent for manual checking. Results that passed automatic and manual checking were used to build the test sets. Automatic quality checks include: 1) applying a count-based n-gram language model trained on Wikipedia monolingual data and removing translations that have perplexity above 3000.0 (English translations only), 2) removing translations that had sentence-level char-BLEU score between the two generated translations below 15 or above 90, 3) removing sentences that contained at least 33% transliterated words, 4) removing translations with at least 50% of words copied from the source sentence, and 5) removing translations that contained more than 50% out-of-vocabulary ratio or 5 total out-of-vocabulary words in the sentences (English translations only). For manual translations, three different raters were asked to rate the sentences from 0 to 100 according to the perceived translation quality. To ensure rating consistency, any evaluation in which the range of scores among the three reviewers was above 30 points was rejected. A fourth rater broke ties by replacing the most diverging translation rating with the new one. This process was repeated until convergence was reached. For each translation, the average score over all raters was taken. Translations whose scores were below 70 were rejected. Finally, an Amazon Mechanical Turk monolingual task was used to judge the fluency of English translations. Five independent human annotators were used to rate the fluency of each English translation from 1 to 5, where an average score less than 3 resulted in the translation being rejected. The resulting passing translations were used to build dev (tune), devtest (validation) and test (test) datasets.",
+    "rai:dataCollectionTimeframe": "May 1, 2018 T00:00:00 to February 4, 2019 T00:00:00",
+    "rai:dataAnnotationPlatform": "Professional translators were given translation tasks and Amazon Mechanical Turk workers were given data quality tasks.",
+    "rai:annotatorDemographics": "Translators were professionals.",
+    "rai:dataUseCases": "The dataset is meant for evaluation settings and can be used for fine-tuning, validation, and testing.",
+    "rai:personalSensitiveInformation": "N/A",
+    "dataset_name": "FLORES",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/flores"
+  },
+  {
+    "sc:description": "The FLORES dataset was introduced to address the challenge of evaluating machine translation systems for low-resource language pairs, specifically Nepali–English and Sinhala–English[1]. These languages were chosen because they present a significant morphological and syntactic difference from English, and there is a scarcity of parallel data available for them[2]. The dataset offers a new benchmark for the machine translation community, particularly focusing on the translation performance for these low-resource language pairs. It consists of sentences extracted from Wikipedia articles, professionally translated, with the aim of providing a challenging testbed for state-of-the-art machine translation systems across different training settings including fully supervised, weakly supervised, semi-supervised, and fully unsupervised learning[3]. increasing the difficulty and requiring domain-independent models",
+    "sc:license": "CC-BY-SA 4.0",
+    "sc:name": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English",
+    "sc:url": "https://github.com/facebookresearch/flores",
+    "sc:creator": [
+      {
+        "@type": "Person",
+        "name": "Francisco Guzman",
+        "email": "mailto:fguzman@fb.com",
+        "affiliation": {
+          "@type": "Organization",
+          "Name": "Facebook Applied Machine Learning"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Peng-Jen Chen",
+        "email": "mailto:pipibjc@fb.com",
+        "affiliation": {
+          "@type": "Organization",
+          "Name": "Facebook AI Research"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Mayle Ott",
+        "email": "mailto:myleott@fb.com",
+        "affiliation": {
+          "@type": "Organization",
+          "Name": "Facebook AI Research"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Juan Pino",
+        "email": "mailto:juancarabina@fb.com",
+        "affiliation": {
+          "@type": "Organization",
+          "Name": "Facebook Applied Machine Learning"
+        }
+      }
+    ],
+    "sc:publisher": "GitHub",
+    "sc:datePublished": "2022-06-30",
+    "sc:inLanguage": [
+      {
+        "name": "Nepali",
+        "alternateName": "ne"
+      },
+      {
+        "name": "English",
+        "alternateName": "en"
+      },
+      {
+        "name": "Sinhala",
+        "alternateName": "si"
+      }
+    ],
+    "cr:citeAs": "@article{nllb2022, author= {NLLB Team, Marta R. Costa-jussà, James Cross, Onur Çelebi, Maha Elbayad, Kenneth Heafield, Kevin Heffernan, Elahe Kalbassi, Janice Lam, Daniel Licht, Jean Maillard, Anna Sun, Skyler Wang, Guillaume Wenzek, Al Youngblood, Bapi Akula, Loic Barrault, Gabriel Mejia Gonzalez, Prangthip Hansanti, John Hoffman, Semarley Jarrett, Kaushik Ram Sadagopan, Dirk Rowe, Shannon Spruit, Chau Tran, Pierre Andrews, Necip Fazil Ayan, Shruti Bhosale, Sergey Edunov, Angela Fan, Cynthia Gao, Vedanuj Goswami, Francisco Guzmán, Philipp Koehn, Alexandre Mourachko, Christophe Ropers, Safiyyah Saleem, Holger Schwenk, Jeff Wang}, title= {No Language Left Behind: Scaling Human-Centered Machine Translation}, year= {2022}}",
+    "cr:isLiveDataset": "1",
+    "rai:dataCollection": "Sentences were extracted from Wikipedia articles, specifically chosen to span a diverse range of domains such as history, law, and sports, amongst others, to ensure a broad coverage of topics. This diversity is crucial for the dataset to challenge and accurately evaluate domain-independent machine translation models. The selected sentences were then professionally translated, underscoring the importance of accurate and fluent translations. The process involved automatic and manual checks to ensure the translations met high-quality standards. Specifically, the dataset underwent careful manual review, which focused on assessing translation quality and fluency",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Unknown",
+    "rai:annotatorDemographics": "Unknown",
+    "rai:dataUseCases": "Evaluating Machine Translation Systems, Research in Low-Resource Language Translation",
+    "rai:personalSensitiveInformation": "unknown",
+    "dataset_name": "FLORES",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/flores"
+  },
+  {
+    "sc:creator": [
+      "Francisco Guzmán",
+      "Peng-Jen Chen",
+      "Myle Ott",
+      "Juan Pino",
+      "Guillaume Lample",
+      "Philipp Koehn",
+      "Vishrav Chaudhary",
+      "Marc'Aurelio Ranzato"
+    ],
+    "sc:datePublished": "2019",
+    "sc:inLanguage": [
+      "English",
+      "Nepali",
+      "Sinhala"
+    ],
+    "cr:citeAs": "@inproceedings{guzman-etal-2019-flores, title = {The {FLORES} Evaluation Datasets for Low-Resource Machine Translation: {N}epali{--}{E}nglish and {S}inhala{--}{E}nglish}, author = {Guzmán, Francisco and Chen, Peng-Jen and Ott, Myle and Pino, Juan and Lample, Guillaume and Koehn, Philipp and Chaudhary, Vishrav and Ranzato, Marc{'}Aurelio}, editor = {Inui, Kentaro and Jiang, Jing and Ng, Vincent and Wan, Xiaojun}, booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)}, month = nov, year = {2019}, address = {Hong Kong, China}, publisher = {Association for Computational Linguistics}, url = {https://aclanthology.org/D19-1632}, doi = {10.18653/v1/D19-1632}, pages = {6098--6111}, abstract = {For machine translation, a vast majority of language pairs in the world are considered low-resource because they have little parallel data available. Besides the technical challenges of learning with limited supervision, it is difficult to evaluate methods trained on low-resource language pairs because of the lack of freely and publicly available benchmarks. In this work, we introduce the FLORES evaluation datasets for Nepali{--}English and Sinhala{--}English, based on sentences translated from Wikipedia. Compared to English, these are languages with very different morphology and syntax, for which little out-of-domain parallel data is available and for which relatively large amounts of monolingual data are freely available. We describe our process to collect and cross-check the quality of translations, and we report baseline performance using several learning settings: fully supervised, weakly supervised, semi-supervised, and fully unsupervised. Our experiments demonstrate that current state-of-the-art methods perform rather poorly on this benchmark, posing a challenge to the research community working on low-resource MT. Data and code to reproduce our experiments are available at https://github.com/facebookresearch/flores.}}",
+    "dataset_name": "FLORES",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/flores"
+  }
+]

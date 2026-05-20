@@ -1,0 +1,40 @@
+[
+  {
+    "rai:dataCollection": "The tiny images dataset on which we based all of our experiments was collected by colleagues at MIT and NYU over the span of six months; it is described in detail in [14]. They assembled it by searching the web for images of every non-abstract English noun in the lexical database WordNet[15, 8]. They used several search engines, including Google, Flickr, and Altavista and kept roughly the first 3000 results for each search term. After collecting all the images for a particular search term, they removed perfect duplicates and images in which an excessively large portion of the pixels were white, as they tended to be synthetic figures rather than natural images. The search term used to find an image provides it with a rough label, although it is extremely unreliable due to the nature of online image search technology. In total, the dataset contains 80 million colour images downscaled to 32 × 32 and spread out across 79000 search terms. Most of our experiments with unsupervised learning were performed on a subset of about 2 million images.",
+    "rai:dataCollectionTimeframe": "6 months",
+    "rai:dataAnnotationPlatform": "Unknown",
+    "rai:annotatorDemographics": "students",
+    "rai:dataUseCases": "image-classification, Training, unsupervised pretraining",
+    "rai:personalSensitiveInformation": "Unknown",
+    "dataset_name": "CIFAR",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/cifar10"
+  },
+  {
+    "cr:citeAs": "@TECHREPORT{Krizhevsky09learningmultiple, author = {Alex Krizhevsky}, title = {Learning multiple layers of features from tiny images}, institution = {}, year = {2009}}",
+    "cr:isLiveDataset": "False",
+    "rai:dataCollection": "Groups at MIT and NYU have collected a dataset of millions of tiny color images from the web. It is, in principle, an excellent dataset for unsupervised training of deep generative models, but previous researchers who have tried this have found it difficult to learn a good set of filters from the images. We show how to train a multi-layer generative model that learns to extract meaningful features which resemble those found in the human visual cortex. Using a novel parallelization algorithm to distribute the work among multiple machines connected on a network, we show how training such a model can be done in reasonable time. A second problematic aspect of the tiny images dataset is that there are no reliable class labels which makes it hard to use for object recognition experiments. We created two sets of reliable labels. The CIFAR-10 set has 6000 examples of each of 10 classes and the CIFAR-100 set has 600 examples of each of 100 non-overlapping classes. Using these labels, we show that object recognition is significantly improved by pre-training a layer of features on a large set of unlabeled tiny images.",
+    "rai:dataCollectionTimeframe": "six months",
+    "rai:dataAnnotationPlatform": "Unknown",
+    "rai:annotatorDemographics": "Groups at MIT and NYU",
+    "rai:dataUseCases": "image recognition and classification",
+    "rai:personalSensitiveInformation": "Unknown",
+    "dataset_name": "CIFAR",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/cifar10"
+  },
+  {
+    "sc:inLanguage": "en",
+    "cr:citeAs": "@TECHREPORT{Krizhevsky09learningmultiple, author = {Alex Krizhevsky}, title = {Learning multiple layers of features from tiny images}, institution = {}, year = {2009}}",
+    "cr:isLiveDataset": "yes",
+    "rai:dataCollection": "Students were hired to label a subset of the tiny images dataset. The labeled subset collected consisted of ten classes of objects, each containing 6000 images. The classes include airplane, automobile (excluding truck or pickup truck), bird, cat, deer, dog, frog, horse, ship, and truck (excluding pickup truck). Each image in the dataset already had a noisy label (the search term used to find the image). The task for the labelers was to filter out the mislabeled images. They were assigned a class and tasked with examining all images found with that class as the search term. Additionally, since the dataset contained approximately 3000 images per search term, the labelers were instructed to examine all images found with a search term that is a hyponym (as defined by WordNet) of the main search term. For example, some hyponyms of 'ship' are 'cargo ship,' 'ocean liner,' and 'frigate.' The labelers were directed to reject images that did not belong to their assigned class.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Unknown",
+    "rai:annotatorDemographics": "students",
+    "rai:dataUseCases": "The CIFAR-10 dataset is primarily used for image classification tasks and serves as a benchmark for evaluating machine learning algorithms in computer vision. It is also employed in transfer learning experiments, educational settings, and research in image processing techniques.",
+    "rai:personalSensitiveInformation": "NA",
+    "dataset_name": "CIFAR",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/cifar10"
+  }
+]

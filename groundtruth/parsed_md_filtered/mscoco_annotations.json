@@ -1,0 +1,40 @@
+[
+  {
+    "cr:citeAs": "@inproceedings{lin2014microsoft, title={Microsoft coco: Common objects in context}, author={Lin, Tsung-Yi and Maire, Michael and Belongie, Serge and Hays, James and Perona, Pietro and Ramanan, Deva and Dollár, Piotr and Zitnick, C Lawrence}, booktitle={Computer Vision--ECCV 2014: 13th European Conference, Zurich, Switzerland, September 6-12, 2014, Proceedings, Part V 13}, pages={740--755}, year={2014}, organization={Springer}}",
+    "cr:isLiveDataset": "false",
+    "rai:dataCollection": "The selection of object categories is a non-trivial exercise. The categories must form a representative set of all categories, be relevant to practical applications and occur with high enough frequency to enable the collection of a large dataset. Other important decisions are whether to include both 'thing' and 'stuff' categories [39] and whether fine-grained [31], [1] and object-part categories should be included. 'Thing' categories include objects for which individual instances may be easily labeled (person, chair, car) where 'stuff' categories include materials and objects with no clear boundaries (sky, street, grass). Since we are primarily interested in precise localization of object instances, we decided to only include 'thing' categories and not 'stuff.' However, since 'stuff' categories can provide significant contextual information, we believe the future labeling of 'stuff' categories would be beneficial. The specificity of object categories can vary significantly. For instance, a dog could be a member of the 'mammal', 'dog', or 'German shepherd' categories. To enable the practical collection of a significant number of instances per category, we chose to limit our dataset to entry-level categories, i.e. category labels that are commonly used by humans when describing objects (dog, chair, person). It is also possible that some object categories may be parts of other object categories. For instance, a face may be part of a person. We anticipate the inclusion of object-part categories (face, hands, wheels) would be beneficial for many real-world applications. We used several sources to collect entry-level object categories of 'things.' We first compiled a list of categories by combining categories from PASCAL VOC [2] and a subset of the 1200 most frequently used words that denote visually identifiable objects [40]. To further augment our set of candidate categories, several children ranging in ages from 4 to 8 were asked to name every object they see in indoor and outdoor environments. The final 272 candidates may be found in the appendix. Finally, the co-authors voted on a 1 to 5 scale for each category taking into account how commonly they occur, their usefulness for practical applications, and their diversity relative to other categories. The final selection of categories attempts to pick categories with high votes, while keeping the number of categories per supercategory (animals, vehicles, furniture, etc.) balanced. Categories for which obtaining a large number of instances (greater than 5,000) was difficult were also removed. To ensure backwards compatibility all categories from PASCAL VOC [2] are also included. Our final list of 91 proposed categories is in Fig. 5(a). Given the list of object categories, our next goal was to collect a set of candidate images. We may roughly group images into three types, Fig. 2: iconic-object images [41], iconic-scene images [3] and non-iconic images. Typical iconic-object images have a single large object in a canonical perspective centered in the image, Fig. 2(a). Iconic-scene images are shot from canonical viewpoints and commonly lack people, Fig. 2(b). Iconic images have the benefit that they may be easily found by directly searching for specific categories using Google or Bing image search. While iconic images generally provide high quality object instances, they can lack important contextual information and non-canonical viewpoints. Our goal was to collect a dataset such that a majority of images are non-iconic, Fig. 2(c). It has been shown that datasets containing more non-iconic images are better at generalizing [42]. We collected non-iconic images using two strategies. First as popularized by PASCAL VOC [2], we collected images from Flickr which tends to have fewer iconic images. Flickr contains photos uploaded by amateur photographers with searchable metadata and keywords. Second, we did not search for object categories in isolation. A search for 'dog' will tend to return iconic images of large, centered dogs. However, if we searched for pairwise combinations of object categories, such as 'dog + car' we found many more non-iconic images. Surprisingly, these images typically do not just contain the two categories specified in the search, but numerous other",
+    "dataset_name": "MSCOCO",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/shunk031/MSCOCO"
+  },
+  {
+    "sc:description": "COCO is a large-scale object detection, segmentation, and captioning dataset.",
+    "sc:license": "Creative Commons Attribution 4.0 License for annotations, Flickr terms of use for the images",
+    "sc:name": "MSCOCO",
+    "sc:url": "https://cocodataset.org/",
+    "sc:creator": "COCO Consortium: Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollar",
+    "sc:publisher": "COCO Consortium: Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollar",
+    "sc:datePublished": "2014",
+    "sc:inLanguage": "en",
+    "cr:citeAs": "https://arxiv.org/abs/1405.0312",
+    "cr:isLiveDataset": "yes",
+    "rai:dataCollection": "Amazon's Mechanical Turk is used to crowdsource the annotation of the images",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "dataset_name": "MSCOCO",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/shunk031/MSCOCO"
+  },
+  {
+    "cr:citeAs": "@inproceedings{lin2014microsoft, title={Microsoft coco: Common objects in context}, author={Lin, Tsung-Yi and Maire, Michael and Belongie, Serge and Hays, James and Perona, Pietro and Ramanan, Deva and Dollár, Piotr and Zitnick, C Lawrence}, booktitle={Computer Vision--ECCV 2014: 13th European Conference, Zurich, Switzerland, September 6-12, 2014, Proceedings, Part V 13}, pages={740--755}, year={2014}, organization={Springer}}",
+    "cr:isLiveDataset": "False",
+    "rai:dataCollection": "To create a large-scale dataset a large set of images containing contextual relationships and non iconic object views was harvested. To achieve this, the technique used queries for pairs of objects in conjunction with images retrieved via scene-based queries. Next, each image was labeled as containing particular object categories using a hierarchical labeling approach. For each category found, the individual instances were labeled, verified, and finally segmented.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Amazon's Mechanical Turk and all the creators of the dataset",
+    "rai:annotatorDemographics": "Creators of this dataset.",
+    "rai:dataUseCases": "image segmentation, object detection, classification",
+    "rai:personalSensitiveInformation": "The COCO Consortium does not own the copyright of the images. Use of the images must abide by the Flickr Terms of Use. The users of the images accept full responsibility for the use of the dataset, including but not limited to the use of any copies of copyrighted images that they may create from the dataset.",
+    "dataset_name": "MSCOCO",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/shunk031/MSCOCO"
+  }
+]

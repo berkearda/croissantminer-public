@@ -1,0 +1,16 @@
+anthropic==0.72.0
+openai==1.76.0
+google-generativeai==0.1.0rc1
+# Canonical PDF parser — produces the annotator-validated gold text (see decisions.md 2026-04-20)
+PyPDF2==3.0.1
+# PyMuPDF retained for parser-comparison benchmark + page-count extraction only
+PyMuPDF==1.24.11
+# Used by pdf/processor.clean_text (hyphenation repair, section detection)
+regex==2024.11.6
+scikit-learn==1.3.2
+numpy==1.24.4
+scipy==1.10.1
+openpyxl==3.1.5
+requests==2.32.3
+tqdm==4.66.5
+python-dotenv==1.0.1

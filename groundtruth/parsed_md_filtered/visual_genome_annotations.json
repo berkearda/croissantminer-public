@@ -1,0 +1,51 @@
+[
+  {
+    "sc:description": "The Visual Genome dataset is created with the aim of training and benchmarking the next generation of computer models for comprehensive scene understanding. Visual Genome has: 108,077 image, 5.4 Million Region Descriptions, 1.7 Million Visual Question Answers, 3.8 Million Object Instances, 2.8 Million Attributes, 2.3 Million Relationships",
+    "sc:license": "Visual Genome by Ranjay Krishna is licensed under a Creative Commons Attribution 4.0 International License",
+    "sc:name": "Visual Genome dataset",
+    "sc:url": "https://doi.org/10.1007/s11263-016-0981-7",
+    "sc:creator": "Ranjay Krishna",
+    "sc:publisher": "International Journal of Computer Vision",
+    "sc:datePublished": "February 06, 2017",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{Krishna2016VisualGC, title={Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations}, author={Ranjay Krishna and Yuke Zhu and Oliver Groth and Justin Johnson and Kenji Hata and Joshua Kravitz and Stephanie Chen and Yannis Kalantidis and Li-Jia Li and David A. Shamma and Michael S. Bernstein and Li Fei-Fei}, journal={International Journal of Computer Vision}, year={2017}, volume={123}, pages={32-73}, url={https://doi.org/10.1007/s11263-016-0981-7}, doi={10.1007/s11263-016-0981-7}}",
+    "cr:isLiveDataset": "No",
+    "rai:dataCollection": "The dataset was collected over the course of 6 months after 15 months of experimentation and iteration on the data representation. Approximately 800,000 Human Intelligence Tasks (HITs) were launched on AMT, where each HIT involved creating descriptions, questions and answers, or region graphs. Each HIT was designed such that workers manage to earn anywhere between $6-$8 per hour if they work continuously, in line with",
+    "dataset_name": "Visual Genome",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/visual_genome"
+  },
+  {
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{Krishna2016VisualGC, title={Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations}, author={Ranjay Krishna and Yuke Zhu and Oliver Groth and Justin Johnson and Kenji Hata and Joshua Kravitz and Stephanie Chen and Yannis Kalantidis and Li-Jia Li and David A. Shamma and Michael S. Bernstein and Li Fei-Fei}, journal={International Journal of Computer Vision}, year={2017}, volume={123}, pages={32-73}, url={https://doi.org/10.1007/s11263-016-0981-7}, doi={10.1007/s11263-016-0981-7}}",
+    "cr:isLiveDataset": "Unknown",
+    "rai:dataCollection": "Unknown",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Amazon Mechanical Turk (AMT)",
+    "rai:annotatorDemographics": "The majority of our workers were between the ages of 25 and 34 years old. Our youngest contributor was 18 years old and the oldest was 68 years old. We also had a near-balanced split of 54.15% male and 45.85% female workers.",
+    "rai:dataUseCases": "a general-purpose representation of the visual world, without bias towards a particular task.",
+    "rai:personalSensitiveInformation": "false",
+    "dataset_name": "Visual Genome",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/visual_genome"
+  },
+  {
+    "sc:description": "However, models used to tackle the rich content in images for cognitive tasks are still being trained using the same datasets designed for perceptual tasks. To achieve success at cognitive tasks, models need to understand the interactions and relationships between objects in an image. When asked 'What vehicle is the person riding?', computers will need to identify the objects in an image as well as the relationships riding(man, carriage) and pulling(horse, carriage) to answer correctly that 'the person is riding a horse-drawn carriage.'",
+    "sc:license": "Creative Commons Attribution 4.0",
+    "sc:name": "visual_genome",
+    "sc:url": "https://huggingface.co/datasets/visual_genome",
+    "sc:creator": "Ranjay Krishna et. al",
+    "sc:publisher": "International Journal of Computer Vision",
+    "sc:datePublished": "06 February 2017",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@article{Krishna2016VisualGC, title={Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations}, author={Ranjay Krishna and Yuke Zhu and Oliver Groth and Justin Johnson and Kenji Hata and Joshua Kravitz and Stephanie Chen and Yannis Kalantidis and Li-Jia Li and David A. Shamma and Michael S. Bernstein and Li Fei-Fei}, journal={International Journal of Computer Vision}, year={2017}, volume={123}, pages={32-73}, url={https://doi.org/10.1007/s11263-016-0981-7}, doi={10.1007/s11263-016-0981-7}}",
+    "cr:isLiveDataset": "",
+    "rai:dataCollection": "Visual Genome was collected and verified entirely by crowd workers from Amazon Mechanical Turk.",
+    "rai:dataCollectionTimeframe": "The dataset was collected over the course of 6 months after 15 months of experimentation and iteration on the data representation.",
+    "rai:dataAnnotationPlatform": "Manual Human Curator",
+    "rai:annotatorDemographics": "The majority of our workers were between the ages of 25 and 34 years old. Our youngest contributor was 18 years old and the oldest was 68 years old. We also had a near-balanced split of 54.15% male and 45.85% female workers. Country Distribution: United States 93.02%, Philippines",
+    "dataset_name": "Visual Genome",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/visual_genome"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "sc:name": "librispeech_asr",
+    "sc:url": "https://huggingface.co/datasets/librispeech_asr",
+    "sc:creator": "Vassil Panayotov et al.",
+    "sc:publisher": "IEEE",
+    "sc:datePublished": "06 August 2015",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "{'chapter_id': 141231, 'file': '/home/patrick/.cache/huggingface/datasets/downloads/extracted/b7ded9969e09942ab65313e691e6fc2e12066192ee8527e21d634aca128afbe2/dev_clean/1272/141231/1272-141231-0000.flac', 'audio': {'path': '/home/patrick/.cache/huggingface/datasets/downloads/extracted/b7ded9969e09942ab65313e691e6fc2e12066192ee8527e21d634aca128afbe2/dev_clean/1272/141231/1272-141231-0000.flac', 'array': array([-0.00048828, -0.00018311, -0.00137329, ..., 0.00079346, 0.00091553, 0.00085449], dtype=float32), 'sampling_rate': 16000}, 'id': '1272-141231-0000', 'speaker_id': 1272, 'text': 'A MAN SAID TO THE UNIVERSE SIR I EXIST'}",
+    "cr:isLiveDataset": "No",
+    "rai:dataCollection": "LibriVox's API with the metadata records from the Internet Archive6 and Project Gutenberg's RDF/XML files7.",
+    "rai:dataCollectionTimeframe": "",
+    "rai:dataAnnotationPlatform": "words are generated with the Sequitur G2P toolkit; Voxforge",
+    "rai:annotatorDemographics": "volunteer",
+    "rai:dataUseCases": "training and evaluating speech recognition systems.",
+    "rai:personalSensitiveInformation": "",
+    "dataset_name": "LibriSpeech",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/librispeech_asr"
+  },
+  {
+    "sc:name": "librispeech_asr",
+    "sc:url": "https://huggingface.co/datasets/librispeech_asr",
+    "sc:creator": [
+      {
+        "@type": "Person",
+        "name": "Vassil Panayotov"
+      },
+      {
+        "@type": "Person",
+        "name": "Guoguo Chen"
+      },
+      {
+        "@type": "Person",
+        "name": "Yoach Lacombe"
+      },
+      {
+        "@type": "Person",
+        "name": "Daniel Povey"
+      },
+      {
+        "@type": "Person",
+        "name": "Sanjeev Khudanpur"
+      }
+    ],
+    "sc:publisher": {
+      "@type": "Person",
+      "name": "Patrick von Platen",
+      "url": "https://huggingface.co/patrickvonplaten"
+    },
+    "sc:datePublished": {
+      "@type": "sc:Date",
+      "@value": "2022-01-25"
+    },
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@inproceedings{panayotov2015librispeech, title={Librispeech: an ASR corpus based on public domain audio books}, author={Panayotov, Vassil and Chen, Guoguo and Povey, Daniel and Khudanpur, Sanjeev}, booktitle={Acoustics, Speech and Signal Processing (ICASSP), 2015 IEEE International Conference on}, pages={5206--5210}, year={2015}, organization={IEEE}}",
+    "cr:isLiveDataset": {
+      "@type": "sc:Boolean",
+      "@value": "False"
+    },
+    "dataset_name": "LibriSpeech",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/librispeech_asr"
+  }
+]

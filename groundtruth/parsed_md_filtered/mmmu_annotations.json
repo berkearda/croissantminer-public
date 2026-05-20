@@ -1,0 +1,260 @@
+[
+  {
+    "sc:description": "A benchmark designs to evaluate multimodal models on massive multi-discipline task demanding college-level subject knowledge and deliberate reasoning. MMMU includes 11.5K meticulously collected multimodal questions from college exams, quizzes, and textbooks, covering six core disciplines: Art & Design, Business, Science, Health & Medicine, Humanities & Social Science, and Tech & Engineering. These questions span 30 subjects and 183 subfields, comprising 30 highly heterogeneous image types, such as charts, diagrams, maps, tables, music sheets, and chemical structures. Unlike existing benchmarks, MMMU focuses on advanced perception and reasoning with domain-specific knowledge, challenging models to perform tasks akin to those faced by experts.",
+    "sc:license": "Apache-2.0 license",
+    "sc:name": "MMMU",
+    "sc:url": "https://mmmu-benchmark.github.io/",
+    "sc:creator": [
+      {
+        "@type": "Person",
+        "email": "mailto:xiangyue@in.ai",
+        "name": "Xiang Yue"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuansheng Ni"
+      },
+      {
+        "@type": "Person",
+        "name": "Kai Zhang"
+      },
+      {
+        "@type": "Person",
+        "email": "mailto:xiangyue@in.ai",
+        "name": "Tianyu Zheng"
+      }
+    ],
+    "sc:publisher": "arXiv",
+    "sc:datePublished": "12/21/2023",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@inproceedings{yue2023mmmu, title={MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI}, author={Xiang Yue and Yuansheng Ni and Kai Zhang and Tianyu Zheng and Ruoqi Liu and Ge Zhang and Samuel Stevens and Dongfu Jiang and Weiming Ren and Yuxuan Sun and Cong Wei and Botao Yu and Ruibin Yuan and Renliang Sun and Ming Yin and Boyuan Zheng and Zhenzhu Yang and Yibo Liu and Wenhao Huang and Huan Sun and Yu Su and Wenhu Chen}, booktitle={Proceedings of CVPR}, year={2024}}",
+    "cr:isLiveDataset": "1",
+    "rai:dataCollection": "The dataset collection takes three stages. Firstly, we go through the common university majors to decide what subjects should be included in our benchmark. The selection is based on the principle that visual inputs should be commonly adopted in the subjects to provide valuable information. Through this principle, we rule out a few subjects like law and linguistics because it is difficult to find enough relevant multimodal problems in these subjects. Consequently, we select 30 subjects from six different disciplines.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "Unknown",
+    "rai:annotatorDemographics": "Students",
+    "rai:dataUseCases": "Testing LLM advanced perception and reasoning with domain-specific knowledge, challenging models to perform tasks akin to those faced by experts",
+    "rai:personalSensitiveInformation": [
+      "Compliance with privacy laws and ethical standards in data handling is paramount. The annotators should avoid collecting questions that contain any private information., Strict adherence to copyright and licensing regulations is mandatory. Data from sources that prohibit copying or redistribution will be explicitly avoided.",
+      "Strict adherence to copyright and licensing regulations is mandatory. Data from sources that prohibit copying or redistribution will be explicitly avoided."
+    ],
+    "dataset_name": "MMMU",
+    "annotator_id": 1,
+    "source_link": "https://huggingface.co/datasets/MMMU/MMMU"
+  },
+  {
+    "sc:description": "MMMU is a benchmark for evaluating multimodal models on massive multi-discipline tasks. It requires college-level subject knowledge and deliberate reasoning. MMMU includes 11.5K meticulously collected multimodal questions from college exams, quizzes, and textbooks, covering six core disciplines: Art & Design, Business, Science, Health & Medicine, Humanities & Social Science, and Tech & Engineering. These questions span 30 subjects and 183 subfields, comprising 30 highly heterogeneous image types, such as charts, diagrams, maps, tables, music sheets, and chemical structures. Unlike existing benchmarks, MMMU focuses on advanced perception and reasoning with domain-specific knowledge, challenging models to perform tasks akin to those faced by experts.",
+    "sc:license": "Apache-2.0",
+    "sc:name": "mmmu",
+    "sc:url": "https://mmmu-benchmark.github.io/",
+    "sc:creator": [
+      {
+        "@type": "Person",
+        "name": "Xiang Yue"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuansheng Ni"
+      },
+      {
+        "@type": "Person",
+        "name": "Kai Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Tianyu Zheng"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruoqi Liu"
+      },
+      {
+        "@type": "Person",
+        "name": "Ge Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Stevens"
+      },
+      {
+        "@type": "Person",
+        "name": "Dongfu Jiang"
+      },
+      {
+        "@type": "Person",
+        "name": "Weiming Ren"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuxuan Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Cong Wei"
+      },
+      {
+        "@type": "Person",
+        "name": "Botao Yu"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruibin Yuan"
+      },
+      {
+        "@type": "Person",
+        "name": "Renliang Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Ming Yin"
+      },
+      {
+        "@type": "Person",
+        "name": "Boyuan Zheng"
+      },
+      {
+        "@type": "Person",
+        "name": "Zhenzhu Yang"
+      },
+      {
+        "@type": "Person",
+        "name": "Yibo Liu"
+      },
+      {
+        "@type": "Person",
+        "name": "Wenhao Huang"
+      },
+      {
+        "@type": "Person",
+        "name": "Huan Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Yu Su"
+      },
+      {
+        "@type": "Person",
+        "name": "Wenhu Chen"
+      }
+    ],
+    "sc:publisher": [
+      {
+        "@type": "Person",
+        "name": "Xiang Yue"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuansheng Ni"
+      },
+      {
+        "@type": "Person",
+        "name": "Kai Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Tianyu Zheng"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruoqi Liu"
+      },
+      {
+        "@type": "Person",
+        "name": "Ge Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Stevens"
+      },
+      {
+        "@type": "Person",
+        "name": "Dongfu Jiang"
+      },
+      {
+        "@type": "Person",
+        "name": "Weiming Ren"
+      },
+      {
+        "@type": "Person",
+        "name": "Yuxuan Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Cong Wei"
+      },
+      {
+        "@type": "Person",
+        "name": "Botao Yu"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruibin Yuan"
+      },
+      {
+        "@type": "Person",
+        "name": "Renliang Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Ming Yin"
+      },
+      {
+        "@type": "Person",
+        "name": "Boyuan Zheng"
+      },
+      {
+        "@type": "Person",
+        "name": "Zhenzhu Yang"
+      },
+      {
+        "@type": "Person",
+        "name": "Yibo Liu"
+      },
+      {
+        "@type": "Person",
+        "name": "Wenhao Huang"
+      },
+      {
+        "@type": "Person",
+        "name": "Huan Sun"
+      },
+      {
+        "@type": "Person",
+        "name": "Yu Su"
+      },
+      {
+        "@type": "Person",
+        "name": "Wenhu Chen"
+      }
+    ],
+    "sc:datePublished": "21st Dec, 2023",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@inproceedings{yue2023mmmu, title={MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI}, author={Xiang Yue and Yuansheng Ni and Kai Zhang and Tianyu Zheng and Ruoqi Liu and Ge Zhang and Samuel Stevens and Dongfu Jiang and Weiming Ren and Yuxuan Sun and Cong Wei and Botao Yu and Ruibin Yuan and Renliang Sun and Ming Yin and Boyuan Zheng and Zhenzhu Yang and Yibo Liu and Wenhao Huang and Huan Sun and Yu Su and Wenhu Chen}, booktitle={Proceedings of CVPR}, year={2024}}",
+    "cr:isLiveDataset": "Yes",
+    "rai:dataCollection": "The dataset was collected in three stages. Firstly, they went through the common university majors to decide what subjects should be included in the benchmark. The selection was based on the principle that visual inputs should be commonly adopted in the subjects to provide valuable information. Consequently, they selected 30 subjects from six different disciplines. In the second stage, they recruited over 50 university students, including co-authors, specializing in these majors as annotators to assist in question collection. They collect multimodal questions from major textbooks and online resources, creating new questions based on their expertise where necessary.",
+    "dataset_name": "MMMU",
+    "annotator_id": 2,
+    "source_link": "https://huggingface.co/datasets/MMMU/MMMU"
+  },
+  {
+    "sc:description": "A benchmark designed to evaluate multimodal models on massive multi-discipline tasks demanding college-level subject knowledge and deliberate reasoning. MMMU includes 11.5K meticulously collected multimodal questions from college exams, quizzes, and textbooks, covering six core disciplines: Art & Design, Business, Science, Health & Medicine, Humanities & Social Science, and Tech & Engineering. These questions span 30 subjects and 183 subfields, comprising 30 highly heterogeneous image types, such as charts, diagrams, maps, tables, music sheets, and chemical structures.",
+    "sc:license": "Apache-2.0 license",
+    "sc:name": "mmmu",
+    "sc:url": "https://mmmu-benchmark.github.io/",
+    "sc:creator": "Xiang Yue IN.AI Research, Yuansheng Ni University of Waterloo, Kai Zhang University of Waterloo, Tianyu Zheng The Ohio State University, Ruoqi Liu The Ohio State University, Ge Zhang Independent, Samuel Stevens The Ohio State University, Dongfu Jiang University of Waterloo, Weiming Ren University of Waterloo, Yuxuan Sun Independent, Cong Wei University of Waterloo, Botao Yu The Ohio State University, Ruibin Yuan Carnegie Mellon University, Renliang Sun University of Waterloo, Ming Yin Princeton University, Boyuan Zheng The Ohio State University, Zhenzhu Yang Independent, Yibo Liu University of Victoria, Wenhao Huang Independent, Huan Sun The Ohio State University, Yu Su The Ohio State University, Wenhu Chen University of Waterloo",
+    "sc:publisher": "https://huggingface.co/datasets/MMMU/MMMU",
+    "sc:datePublished": "12/21/2023",
+    "sc:inLanguage": "English",
+    "cr:citeAs": "@inproceedings{yue2023mmmu, title={MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI}, author={Xiang Yue and Yuansheng Ni and Kai Zhang and Tianyu Zheng and Ruoqi Liu and Ge Zhang and Samuel Stevens and Dongfu Jiang and Weiming Ren and Yuxuan Sun and Cong Wei and Botao Yu and Ruibin Yuan and Renliang Sun and Ming Yin and Boyuan Zheng and Zhenzhu Yang and Yibo Liu and Wenhao Huang and Huan Sun and Yu Su and Wenhu Chen}, booktitle={Proceedings of CVPR}, year={2024}",
+    "cr:isLiveDataset": "False",
+    "rai:dataCollection": "The dataset collection is based on three stages. Firstly, we go through the common university majors to decide what subjects should be included in our benchmark. The selection is based on the principle that visual inputs should be commonly adopted in the subjects to provide valuable information. Through this principle, we rule out a few subjects like law and linguistics because it is difficult to find enough relevant multimodal problems in these subjects. Consequently, we select 30 subjects from six different disciplines. In the second stage, we recruit over 50 university students, including co-authors, specializing in these majors as annotators to assist in question collection. They collect multimodal questions from major textbooks and online resources, creating new questions based on their expertise where necessary. The annotators are instructed to adhere to copyright and license regulations, avoiding data from sites prohibiting copy and redistribution. Given the arising data contamination concerns of foundation models, the annotators are advised to select questions without immediately available answers, such as those with answers in separate documents or at the end of textbooks. This process results in a diverse collection of 13K questions from various sources.",
+    "rai:dataCollectionTimeframe": "Unknown",
+    "rai:dataAnnotationPlatform": "University",
+    "rai:annotatorDemographics": "University Students and co-authors of the dataset",
+    "rai:dataUseCases": "MMMU is designed to measure three essential skills in LMMs: perception, knowledge, and reasoning. The aim is to evaluate how well these models can not only perceive and understand information across different modalities but also apply reasoning with subject-specific knowledge to derive the solution.",
+    "rai:personalSensitiveInformation": "The guidelines for the annotators emphasized strict compliance with copyright and licensing rules from the initial data source, specifically avoiding materials from websites that forbid copying and redistribution. Should you encounter any data samples potentially breaching the copyright or licensing regulations of any site, we encourage you to notify us. Upon verification, such samples will be promptly removed.",
+    "dataset_name": "MMMU",
+    "annotator_id": 3,
+    "source_link": "https://huggingface.co/datasets/MMMU/MMMU"
+  }
+]
