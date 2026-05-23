@@ -8,7 +8,7 @@ Automated extraction of Croissant RAI metadata from machine-learning dataset pap
 
 ## Authors
 
-Berke Arda (ETH Zurich), Mubashara Akhtar (AI Center, ETH Zurich), Ahmetcan Yavuz (ETH Zurich), Paul Gerry (ETH Zurich; CSAIL, MIT), Sebastian Lobentanzer (Helmholtz Zentrum München), Nobin Sarwar (University of Maryland Baltimore County), Joan Giner-Miguelez (Barcelona Supercomputing Center), Kongtao Chen (Google), Luyao Zhang (Duke Kunshan University), Mrinmaya Sachan (ETH Zurich).
+Berke Arda (ETH Zurich), [Mubashara Akhtar (AI Center, ETH Zurich)](https://www.mubasharaakhtar.com/), Ahmetcan Yavuz (ETH Zurich), Paul Gerry (ETH Zurich; CSAIL, MIT), Sebastian Lobentanzer (Helmholtz Zentrum München), [Nobin Sarwar (University of Maryland Baltimore County)](https://smsnobin77.github.io/), [Joan Giner-Miguelez (Barcelona Supercomputing Center)](https://www.joanginermiguelez.com/), Kongtao Chen (Google), [Luyao Zhang (Duke Kunshan University)](https://scholars.duke.edu/person/luyao.zhang), Mrinmaya Sachan (ETH Zurich).
 
 ## What is this
 
