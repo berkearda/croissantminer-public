@@ -151,3 +151,18 @@ Released under the MIT License. See [LICENSE](LICENSE).
 ## Acknowledgements
 
 We thank the 22 annotators whose ratings form the gold benchmark, and the ETH Zurich LRE group for institutional support. The benchmark builds on the MLCommons Croissant schema and the broader RAI metadata community.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=berkearda/croissantminer-public&type=Date)](https://www.star-history.com/#berkearda/croissantminer-public&Date)
+
+---
+
+<div align="center">
+
+  **⭐ If you find this repository useful, please consider starring it! ⭐**
+  
+  [![GitHub stars](https://img.shields.io/github/stars/berkearda/croissantminer-public?style=social)](https://github.com/berkearda/croissantminer-public)
+  [![GitHub forks](https://img.shields.io/github/forks/berkearda/croissantminer-public?style=social)](https://github.com/berkearda/croissantminer-public)
+
+</div>
